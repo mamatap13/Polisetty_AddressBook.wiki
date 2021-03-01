@@ -20,10 +20,12 @@ This project is a working application that allows a user to create an instance o
 C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object Associations for this project.
 
 ## D. Working Screenshots: 
-### Work Instance 1: Read in entries from the database followed by listing. 
-### Work Instance 2: Addition of new AddressEntry object followed by listing
-### Work Instance 3: Do a removal of an entry followed by a listing
-### Work Instance 4: Do a find using input that should retrieve at least one entry. And then do a find using input that should retrieve no entries.
+#### [Word Document here](https://github.com/mamatap13/Polisetty_AddressBook/blob/master/Project1_WorkingScreenshots.docx)
+#### Work Instance 1: Read in entries from the database followed by listing. 
+![workinstance1] (/screenshots/workinstance1.1.png)
+#### Work Instance 2: Addition of new AddressEntry object followed by listing
+#### Work Instance 3: Do a removal of an entry followed by a listing
+#### Work Instance 4: Do a find using input that should retrieve at least one entry. And then do a find using input that should retrieve no entries.
 
 
 
