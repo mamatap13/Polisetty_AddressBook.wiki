@@ -3,16 +3,16 @@
 ### 1. State of System: 
 This project is a working application that allows a user to create an instance of an Address Book. A user can load from a file, add, remove, find, and list address entries by navigating through the application menu.
 ### 2. List of Classes:
-AddressBookApplication class
+#### AddressBookApplication class
 - main class to run the project
-AddressBook class
+#### AddressBook class
 - creates an instance of an AddressBook collection and contains methods to populate/interact with the collection
-AddressEntry class
+- uses a TreeMap implementation to keep entries sorted in the natural ordering of its keys, also uses a case-insensitive comparator
+- TreeMap achieves runtime efficiency of O(log n) for loading, addition, find, and removal 
+#### AddressEntry class
 - creates an instance of of an AddressEntry that is added to the AddressBook
-Menu class
+#### Menu class
 - contains prompts to the user to set AddressEntry elements
-
-A.2)List of Classes: with brief desciption of purpose, discuss any data structures/algorithms used their efficiency in relation to the main operations of our menu - loading, addition, removal, find, listing, saving. Use O(n) terminonlogy where n is the number of entries.
 
 ## Section B: JavaDoc URL: Posting of JavaDoc code to your server account. Turn in URL to website. Every class, its variables and methods MUST be documented/described --not just listed.
 
