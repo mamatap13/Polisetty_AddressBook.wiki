@@ -14,11 +14,10 @@ This project is a working application that allows a user to create an instance o
 #### Menu class
 - contains prompts to the user to set AddressEntry elements
 
-## B. JavaDoc URL: Posting of JavaDoc code to your server account. Turn in URL to website. Every class, its variables and methods MUST be documented/described --not just listed.
+## B. JavaDoc URL: 
 
 ## Section C: UML/Design: contains the following
-C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object Associations for this project.
-
+C.1) UML Class Hierarchy Diagram: 
 ## D. Working Screenshots: 
 #### [Word Document here](https://github.com/mamatap13/Polisetty_AddressBook/blob/master/Project1_WorkingScreenshots.docx)
 #### Work Instance 1: Read in entries from the database followed by listing. 
