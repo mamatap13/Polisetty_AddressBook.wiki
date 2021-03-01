@@ -26,7 +26,7 @@ C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object A
 ![](/screenshots/workinstance1_2.png)
 #### Work Instance 2: Addition of new AddressEntry object followed by listing
 ![](/screenshots/workinstance2_1.png)
-![]/screenshots/workinstance2_2.png)
+![](/screenshots/workinstance2_2.png)![cat](http://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Neighbours_Siamese.jpg/640px-Neighbours_Siamese.jpg)
 #### Work Instance 3: Do a removal of an entry followed by a listing
 ![](/screenshots/workinstance3_1.png)
 ![](/screenshots/workinstance3_2.png)
