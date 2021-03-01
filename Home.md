@@ -1,6 +1,17 @@
 # Polisetty_AddressBook Wiki
-## Section A: Description- give a detailed description of how your system works including:
-A.1)State of System: a description of what parts are or are not working ---give details. If your system is NOT working and you do not show screenshots of how it is failing and show you have through screen shots tried to insert breakpoints and done debugging you will have points taken off.
+## A. Description- give a detailed description of how your system works including:
+### 1. State of System: 
+This project is a working application that allows a user to create an instance of an Address Book. A user can load from a file, add, remove, find, and list address entries by navigating through the application menu.
+### 2. List of Classes:
+AddressBookApplication class
+- main class to run the project
+AddressBook class
+- creates an instance of an AddressBook collection and contains methods to populate/interact with the collection
+AddressEntry class
+- creates an instance of of an AddressEntry that is added to the AddressBook
+Menu class
+- contains prompts to the user to set AddressEntry elements
+
 A.2)List of Classes: with brief desciption of purpose, discuss any data structures/algorithms used their efficiency in relation to the main operations of our menu - loading, addition, removal, find, listing, saving. Use O(n) terminonlogy where n is the number of entries.
 
 ## Section B: JavaDoc URL: Posting of JavaDoc code to your server account. Turn in URL to website. Every class, its variables and methods MUST be documented/described --not just listed.
