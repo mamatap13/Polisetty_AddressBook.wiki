@@ -14,7 +14,7 @@ This project is a working application that allows a user to create an instance o
 #### Menu class
 - contains prompts to the user to set AddressEntry elements
 
-## B. JavaDoc URL: 
+## B. JavaDoc URL: http://csweb01.csueastbay.edu/~gv9795/cs_401/docs
 
 ## Section C: UML/Design: contains the following
 C.1) UML Class Hierarchy Diagram: 
